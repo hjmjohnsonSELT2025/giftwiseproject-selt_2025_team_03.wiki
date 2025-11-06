@@ -8,7 +8,14 @@
 The goal of this SaaS application is to facilitate event planning by recording and managing attendees' gifts based on their interests, with gift suggestions proposed via external Large Language Model (LLM) API calls to provide assistance. This multi-user web interface would require new users to register for an account where they can update their interests, shop for other users, or manage individuals within their party. A registered user can add individuals within their party to act all as recipients/gifters without requiring each individual user to create an account, allowing for a shared account within an immediate family/party, but still allowing the gifters to individualize recipients.
 
 
+<!-- Based on requirements in our project-overview handout. -->
+
 The application also plans to implement features to plan budgets for specific events, provide secure password encryption, manage/view upcoming and past events, hide gift ideas from recipients, upcoming event reminders, and collaborative discussion threads between parties. 
+
+<!-- lo-fi proposal—this one has a little work-flow too. Still trying to maintain that modular dashboard page with the buttons our team discussed.-->
+
+[lo_fi_proposal.png.pdf](https://github.com/user-attachments/files/23401825/lo_fi_proposal.png.pdf)
+
 
 
     
