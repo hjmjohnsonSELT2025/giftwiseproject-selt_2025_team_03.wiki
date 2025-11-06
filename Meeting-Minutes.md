@@ -2,20 +2,27 @@
 # 2025-11-6 Morning In-Person Meeting
 
 ## Attended by: Sullivan, Molly, Blake
-#### User Stories
----
-Discussed proposed user stories. Diving remaining requirements amongst team members to transform into user stories. 
 
-
+- Discussed proposed user stories. Diving remaining requirements amongst team members to transform into user stories and complete tasks for Friday. 
+- Created a Word doc shared amongst all members to format a project summary. It will be 1-2 paragraphs of the general workflow, with then 1-3 LoFi drawings, to be copied over to the Project Summary wiki page.
+      - Sullivan will upload pictures to GitHub, and draft 1-2 paragraphs in Word Doc for review Friday
+- For later User Stories prep for Friday:
+      - Blake and Sullivan (up to certain portion as doing project summary) will upload User Stories for aa-db under Issues 
+      - Anel and Molly will upload User Stories for dc-gb under Issues
+      - Anyone can do stories for h
+      - User Stories should be named: featureName
+      - Put requirement under the label feature (example c - Events a has  label of: events - a)
+      - Issues > new Issue > User Story (keep ** ** of each line, but otherwise edit text/can remove brackets)
 
 # 2025-11-4 Evening In-Person Meeting (back post from existing notes)
 
 ## Attended by: Sullivan, Molly, Anel
-#### Low-Fidelity Site Prototypes
-
+- Low-Fidelity Site Prototypes
+- Further continued to do Lo-Fi drawings, caught Anel up on progress, and had him start Lo-Fi from the Main/home page
+- Concluded that we'd need longer meetings for initial setup, 
 
 #  2025-11-4 Morning In-Person Meeting (back post from existing notes)
 
 ## Attended by: Sullivan, Molly, Blake
-
-- 
+- Go over specific requirements, start planning of Lo-Fi drawings
+- As Blake can't attend evenings, assigned him to upload his Lo-Fi drawing to Teams
