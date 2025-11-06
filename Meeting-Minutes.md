@@ -1,15 +1,19 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 # 2025-11-6 Morning In-Person Meeting
 
-## Attended by: 
--
+## Attended by: Sullivan, Molly, Blake
+#### User Stories
+---
 
-# 2025-11-3 Evening In-Person Meeting (back post from existing notes)
+
+
+# 2025-11-4 Evening In-Person Meeting (back post from existing notes)
 
 ## Attended by: Sullivan, Molly, Anel
-- 
+#### Low-Fidelity Site Prototypes
 
-#  2025-11-3 Morning In-Person Meeting (back post from existing notes)
+
+#  2025-11-4 Morning In-Person Meeting (back post from existing notes)
 
 ## Attended by: Sullivan, Molly, Blake
 
