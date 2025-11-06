@@ -4,6 +4,7 @@
 ## Attended by: Sullivan, Molly, Blake
 #### User Stories
 ---
+Discussed proposed user stories. Diving remaining requirements amongst team members to transform into user stories. 
 
 
 
