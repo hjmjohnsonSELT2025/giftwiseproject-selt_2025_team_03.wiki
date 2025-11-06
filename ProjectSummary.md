@@ -1,2 +1,14 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 
+# Gift Wise
+### Team 3
+
+<!-- Establish need: Event planning can be tedious. Our team is looking to facilitate this. -->
+
+The goal of this SaaS application is to facilitate event planning by recording and managing attendees' gifts based on their interests, with gift suggestions proposed via external Large Language Model (LLM) API calls to provide assistance. This multi-user web interface would require new users to register for an account where they can update their interests, shop for other users, or manage individuals within their party. A registered user can add individuals within their party to act all as recipients/gifters without requiring each individual user to create an account, allowing for a shared account within an immediate family/party, but still allowing the gifters to individualize recipients.
+
+
+The application also plans to implement features to plan budgets for specific events, provide secure password encryption, manage/view upcoming and past events, hide gift ideas from recipients, upcoming event reminders, and collaborative discussion threads between parties. 
+
+
+    
