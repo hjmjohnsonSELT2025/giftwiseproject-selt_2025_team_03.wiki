@@ -1,3 +1,4 @@
+[Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 # 2025-11-6 Morning In-Person Meeting
 
 ## Attended by: 
