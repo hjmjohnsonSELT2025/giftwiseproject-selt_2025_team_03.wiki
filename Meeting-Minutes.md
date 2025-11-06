@@ -1,9 +1,9 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 # Meeting Minutes
-### Meet 5 times a week with TTH meetings in morning and evening, and evening meeting on Fridays
+### Meet 5 times a week with TTH meetings in morning and evening, and Fridays during the evening.
 - Blake cannot attend TTh evening meetings
 - Anel cannot attend TTh morning meetings
-- Allows for everyone to attend at least 3 meetings and all can attend Fridays
+- Allows for everyone to attend at least 3 meetings with Friday's attended by all
 
 
 # 2025-11-6 Morning In-Person Meeting 
