@@ -15,8 +15,9 @@ The application also plans to implement features to plan budgets for specific ev
 <!-- lo-fi proposal—this one has a little work-flow too. Still trying to maintain that modular dashboard page with the buttons our team discussed.-->
 
 
-
-<img width="500" height="auto" alt="lo_fi_proposal" src="https://github.com/user-attachments/assets/5c9e82c1-829c-493f-a2a8-545d3c77bb73" />
-
+<div align='center'>
+    <p><i>Low-Fidelity Dashboard Page</i></p>
+    <img width="500" height="auto" alt="lo_fi_proposal" src="https://github.com/user-attachments/assets/5c9e82c1-829c-493f-a2a8-545d3c77bb73" />
+</div>
 
     
