@@ -1,5 +1,11 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
-# 2025-11-6 Morning In-Person Meeting
+# Meeting Minutes
+### Meet 5 times a week with TTH meetings in morning and evening, and evening meeting on Fridays
+- Blake cannot attend TTh evening meetings
+- Anel cannot attend TTh morning meetings
+
+
+# 2025-11-6 Morning In-Person Meeting 
 
 ## Attended by: Sullivan, Molly, Blake
 
