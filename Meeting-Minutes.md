@@ -3,6 +3,7 @@
 ### Meet 5 times a week with TTH meetings in morning and evening, and evening meeting on Fridays
 - Blake cannot attend TTh evening meetings
 - Anel cannot attend TTh morning meetings
+- Allows for everyone to attend at least 3 meetings and all can attend Fridays
 
 
 # 2025-11-6 Morning In-Person Meeting 
