@@ -3,8 +3,16 @@
 ### Meet 5 times a week with TTH meetings in morning and evening, and Fridays during the evening.
 - Blake cannot attend TTh evening meetings
 - Anel cannot attend TTh morning meetings
-- Allows for everyone to attend at least 3 meetings with Friday's attended by all
+- Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-7 Afternoon In-Person/Zoom Meeting
+
+## Attended by: Sullivan, Molly, Blake, Anel
+
+- Finalized the project summary, discussing some of the big ideas that we will need for the project.
+- Discussed the meeting times for the upcoming week so that we can have at least 3 people meet at a time.
+- Discussed and finalized the user stories that we want to keep and the ones that we want to discard.
+- No tasks to complete until the next meeting, focus on hw6.
 
 # 2025-11-6 Morning In-Person Meeting 
 
