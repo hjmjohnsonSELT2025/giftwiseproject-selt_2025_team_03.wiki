@@ -10,6 +10,7 @@
 - Sullivan starting some app setup
 - Anel is also doing initial test writing
 - John did not show up, so we reached out the the TAs
+- Anel and Molly started a draft doc for Cucumber tests
 
 # 2025-11-11 Morning In-Person Meeting
 ## Attended by: Sullivan, Blake, Molly
