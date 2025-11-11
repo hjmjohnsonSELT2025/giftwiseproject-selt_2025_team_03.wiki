@@ -8,7 +8,9 @@
 # 2025-11-11 Morning In-Person Meeting
 ## Attended by: Sullivan, Blake, Molly
 - Iteration proposal: To create the registration, login and dashboard pages for this week.
-- Sullivan will start initial code pages, Blake will do some LoFi drawings, and Molly will do initial tests (separate from Sullivan) for when there is time.
+- Created GRADING.json
+- Started creation of Heroku app
+
 
 
 # 2025-11-7 Afternoon In-Person/Zoom Meeting
