@@ -5,13 +5,18 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-11 Evening In-Person Meeting
+## Attended by: Sullivan, Anel, Molly
+- Sullivan starting some app setup
+- Anel is also doing initial test writing
+- John did not show up, so we reached out the the TAs
+
 # 2025-11-11 Morning In-Person Meeting
 ## Attended by: Sullivan, Blake, Molly
 - Iteration proposal: To create the registration, login and dashboard pages for this week.
 - Created GRADING.json
 - Started creation of Heroku app
-
-
+- Generalized tasks include Sullivan on base app setup, Molly on initial test writing, Blake on Lo-Fis
 
 # 2025-11-7 Afternoon In-Person/Zoom Meeting
 
