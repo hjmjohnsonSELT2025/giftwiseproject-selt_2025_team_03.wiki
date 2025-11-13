@@ -5,6 +5,12 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-13 Morning In-Person Meeting
+## Attended by: Sullivan, Blake, Molly
+- Gave update on current workloads (Molly will start work asap finishing existing SELT deliverables, Blake has gotten a base app launched but with the check the logs, Blake will start further work this evening on LoFi before aiding in any other lacking areas)
+- Worktime to help debug Sullivan's launching of app, get members' Heroku linked
+- 
+
 # 2025-11-11 Evening In-Person Meeting
 ## Attended by: Sullivan, Anel, Molly
 - Sullivan starting some app setup
