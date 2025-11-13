@@ -8,8 +8,10 @@
 # 2025-11-13 Morning In-Person Meeting
 ## Attended by: Sullivan, Blake, Molly
 - Gave update on current workloads (Molly will start work asap finishing existing SELT deliverables, Blake has gotten a base app launched but with the check the logs, Blake will start further work this evening on LoFi before aiding in any other lacking areas)
-- Worktime to help debug Sullivan's launching of app, get members' Heroku linked
-- 
+- Worktime to help debug Sullivan's launching of app (there is now a form of a link working, no --tails error message), get members' Heroku linked
+- Tags for effort score, priority, type of task (in addition to sprint allocation)
+- Remaining work split is Sullivan will do what templating he can, Blake will get what supporting work he can done, and Molly will finish up deliverables asap so can aid in sprint
+- Will check in on class Friday for if the Friday meeting should be extended for making sure all things are there
 
 # 2025-11-11 Evening In-Person Meeting
 ## Attended by: Sullivan, Anel, Molly
