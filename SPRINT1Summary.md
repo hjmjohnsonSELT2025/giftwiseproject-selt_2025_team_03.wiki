@@ -63,7 +63,7 @@ Recipients Table:
 * **Delete recipient** – In Progress 
 * **Dashboard with summary cards** – In Progress
 
-**Summary:** For Sprint 1, We have successfully set up our development environment, GitHub repository, and deployed initial version to Heroku. Implemented features for User Login and Logout, Signup, and Dashboard. Core authentication and recipient features will be implemented in the next sprint. 
+**Summary:** For Sprint 1, We have successfully set up our development environment, GitHub repository, and deployed initial version to Heroku. Implemented features for User Login and Logout, Signup, and Dashboard. Core authentication and recipient functionality will be implemented in the next sprint. 
 
 ---
 
@@ -72,7 +72,6 @@ Recipients Table:
 * **Heroku PostgreSQL Configuration** – Initial deployment failed due to SQLite vs PostgreSQL mismatch. Resolved by updating Gemfile and running migrations.
 * **Git Workflow and Merge Conflicts** – Learning curve with branching and pull requests.
 * **Time Management** – Underestimated initial Rails setup time.
-## Actions for Future Iterations
 
 ---
 
