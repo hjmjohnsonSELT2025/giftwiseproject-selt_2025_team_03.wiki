@@ -2,10 +2,6 @@
 
 ## UI Sketches and Storyboards
 
-# Sprint 1 Summary
-
-## UI Sketches and Storyboards
-
 ### 1. Login Page
 ![Login Page](login_sketch.png)
 *Users can log into their account with email and password*
