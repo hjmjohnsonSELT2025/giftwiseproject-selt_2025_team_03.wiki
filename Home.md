@@ -1,3 +1,5 @@
+# Gift Wise Project Wiki
+
 Welcome to the **Gift Wise** project wiki. This documentation tracks our development progress, team decisions, and resources throughout the semester.
 
 ---
