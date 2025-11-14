@@ -1,6 +1,82 @@
+# Sprint 1 Summary
+
+## UI Sketches and Storyboards
+
+# Sprint 1 Summary
+
+## UI Sketches and Storyboards
+
+### 1. Login Page
+![Login Page](login_sketch.png)
+*Users can log into their account with email and password*
+
+### 2. Registration Page
+![Registration Page](registration_sketch.png)
+*New users create an account with basic information*
+
+### 3. Dashboard
+![Dashboard](dashboard_sketch.png)
+*Main home page showing navigational options and recent activity*
+
+### 4. Create Recipient Form
+![Recipient Form](recipient_form_sketch.png)
+*Form to add a new gift recipient with their details*
+
+### 5. Recipients List
+![Recipients List](recipients_list_sketch.png)
+*View all recipients with options to edit or delete*
+
+## Database Schema
+
+### Tables for Sprint 1
+
+![Database Diagram](database_sketch.png)
+
+Users Table:
+- Stores user account information
+- Required fields: name, email, password
+
+Recipients Table:
+- Stores gift recipient information
+- Belongs to a user (user_id foreign key)
+- Contains details for AI gift suggestions
+
+## Features Selected for Sprint 1
+- User authentication (login/logout/signup)
+- User dashboard with summary
+- Create and view recipients
+- Basic navigation
+
+## Status
+In progress Features:
+- User signup with validation (email, password)
+- User login with session management
+- User logout
+- Create recipients form
+- Recipients list view with delete functionality
+- Dashboard with summary card
+- Basic navigation between pages
+
+In Progress Testing:
+- Cucumber acceptance tests:
+- RSpec unit tests: 
+- SimpleCov coverage:
+
+In Progress Deployment:
+- Successfully deployed Initial Commit to Heroku
+- Git tag creation: selt2025_sprint1
+- GRADING.json created and committed
+
+## Problems Encountered
+### Heroku Deployment Failed
+Problem: App crashed on Heroku with database error
+Solution: Ran `heroku run rails db:migrate` after deployment. Added PostgreSQL to production
+
+## Actions for Future Iterations
+
+
+
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 
-<img width="409" height="531" alt="image" src="https://github.com/user-attachments/assets/e9c62909-20ee-48f4-ae64-6ab18d7a95af" />
 
-<img width="437" height="531" alt="image" src="https://github.com/user-attachments/assets/74b4ead0-36b8-466d-959f-73bf80ba28a9" />
 
