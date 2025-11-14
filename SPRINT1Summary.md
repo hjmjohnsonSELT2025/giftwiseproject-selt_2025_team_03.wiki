@@ -2,48 +2,35 @@
 
 ## UI Sketches
 
+**Pictured below are our lo-fi sketches for Sprint 1 features:**
+
 ### 1. Login Page
 ![Login Page](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/login_sketch.png)
-
-*Users can log into their account with email and password*
 
 ### 2. Registration Page
 ![Registration Page](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/registration_sketch.png)
 
-*New users create an account with basic information*
-
 ### 3. Dashboard
-
 ![Dashboard](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/dashboard_sketch.png)
-
-*Main home page showing navigational options and recent activity*
 
 ### 4. Create Recipient Form
 ![Recipient Form](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/recipient_form_sketch.png)
 
-*Form to add a new gift recipient with their details*
-
 ### 5. Recipients List
 ![Recipients List](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/recipient_list_sketch.png)
 
-*View all recipients with options to edit or delete*
+---
 
 ## Sprint 1 User Flow Storyboard
 ![User Flow Storyboard](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/sprint_1_storyboard.png)
 
-1. **New User Path:**
-   Login Page → Click "Sign Up" → Signup Page → Submit Form → Dashboard
+**Navigation Flow:**
+- New users: Login → Sign Up → Dashboard
+- Returning users: Login → Dashboard
+- Managing recipients: Dashboard → Recipients List → Add/Edit/Delete
+- Logout: Any page → Login
 
-2. **Returning User Path:**
-   Login Page → Enter credentials + Click Login → Dashboard
-
-3. **Managing Recipients:**
-   Dashboard → Click "Recipients" nav → Recipients List
-   Recipients List → Click "+ Add Recipient" → Create Recipient Form
-   Create Recipient Form → Click "Save" → Recipients List
-
-4. **Logout:**
-   Any Page → Click "Logout" → Login Page
+---
 
 ## Database Schema
 
@@ -60,40 +47,50 @@ Recipients Table:
 - Belongs to a user (user_id foreign key)
 - Contains details for AI gift suggestions
 
-## Features Selected for Sprint 1
-- User authentication (login/logout/signup)
-- User dashboard with summary
-- Create and view recipients
-- Basic navigation
+---
 
-## Status
-In progress Features:
-- User signup with validation (email, password)
-- User login with session management
-- User logout
-- Create recipients form
-- Recipients list view with delete functionality
-- Dashboard with summary card
-- Basic navigation between pages
+## Summary of Iteration
 
-In Progress Testing:
-- Cucumber acceptance tests:
-- RSpec unit tests: 
-- SimpleCov coverage:
+### Feature Completion
 
-In Progress Deployment:
-- Successfully deployed Initial Commit to Heroku
-- Git tag creation: selt2025_sprint1
-- GRADING.json created and committed
+**List of selected features for Sprint 1:**
 
-## Problems Encountered
-### Heroku Deployment Failed
-Problem: App crashed on Heroku with database error
-Solution: Ran `heroku run rails db:migrate` after deployment. Added PostgreSQL to production
+* **User sign up** – Completed
+* **User login** – Completed
+* **User logout** – Completed
+* **Create recipient with detailed profile** – In Progress 
+* **View recipients list** – In Progress 
+* **Delete recipient** – In Progress 
+* **Dashboard with summary cards** – In Progress
 
+**Summary:** For Sprint 1, We have successfully set up our development environment, GitHub repository, and deployed initial version to Heroku. Implemented features for User Login and Logout, Signup, and Dashboard. Core authentication and recipient features will be implemented in the next sprint. 
+
+---
+
+## Problems / Issues Encountered
+
+* **Heroku PostgreSQL Configuration** – Initial deployment failed due to SQLite vs PostgreSQL mismatch. Resolved by updating Gemfile and running migrations.
+* **Git Workflow and Merge Conflicts** – Learning curve with branching and pull requests.
+* **Time Management** – Underestimated initial Rails setup time.
 ## Actions for Future Iterations
 
+---
 
+## Mitigation Actions for Future Iterations
+
+* Start sprints earlier
+* Implement daily standups to track progress
+* Clearly assign tasks to specific team members
+* Write tests before implementation code
+* Use feature branches to avoid merge conflicts
+* Hold each other accountable with weekly check-ins
+
+---
+
+## Conclusion
+**Sprint Results:** Sprint 1 is progressing well. We completed planning, created UI sketches and storyboards, designed our database schema, and began implementing core features. The initial learning curve with Rails and Git slowed us slightly, but we've established good processes going forward.
+
+**Next Steps:** Completing user authentication, finishing recipients CRUD operations, implementing dashboard functionality, and recipient functionality will get pushed into next iteration. For Sprint 2, we will focus on the user stories that contain events feature, LLM integration for gift suggestions, and UI styling improvements.
 
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 
