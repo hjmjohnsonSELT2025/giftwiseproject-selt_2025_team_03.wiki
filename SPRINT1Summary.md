@@ -1,6 +1,6 @@
 # Sprint 1 Summary
 
-## UI Sketches and Storyboards
+## UI Sketches
 
 ### 1. Login Page
 ![Login Page](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/login_sketch.png)
@@ -27,6 +27,23 @@
 ![Recipients List](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/recipient_list_sketch.png)
 
 *View all recipients with options to edit or delete*
+
+## Sprint 1 User Flow Storyboard
+![User Flow Storyboard](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/sprint_1_storyboard.png)
+
+1. **New User Path:**
+   Login Page → Click "Sign Up" → Signup Page → Submit Form → Dashboard
+
+2. **Returning User Path:**
+   Login Page → Enter credentials + Click Login → Dashboard
+
+3. **Managing Recipients:**
+   Dashboard → Click "Recipients" nav → Recipients List
+   Recipients List → Click "+ Add Recipient" → Create Recipient Form
+   Create Recipient Form → Click "Save" → Recipients List
+
+4. **Logout:**
+   Any Page → Click "Logout" → Login Page
 
 ## Database Schema
 
