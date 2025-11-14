@@ -3,30 +3,36 @@
 ## UI Sketches and Storyboards
 
 ### 1. Login Page
-![Login Page](login_sketch.png)
+![Login Page](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/login_sketch.png)
+
 *Users can log into their account with email and password*
 
 ### 2. Registration Page
-![Registration Page](registration_sketch.png)
+![Registration Page](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/registration_sketch.png)
+
 *New users create an account with basic information*
 
 ### 3. Dashboard
-![Dashboard](dashboard_sketch.png)
+
+![Dashboard](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/dashboard_sketch.png)
+
 *Main home page showing navigational options and recent activity*
 
 ### 4. Create Recipient Form
-![Recipient Form](recipient_form_sketch.png)
+![Recipient Form](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/recipient_form_sketch.png)
+
 *Form to add a new gift recipient with their details*
 
 ### 5. Recipients List
-![Recipients List](recipients_list_sketch.png)
+![Recipients List](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/recipient_list_sketch.png)
+
 *View all recipients with options to edit or delete*
 
 ## Database Schema
 
 ### Tables for Sprint 1
 
-![Database Diagram](database_sketch.png)
+![Database Diagram](https://raw.githubusercontent.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/main/images/database_diagram.png)
 
 Users Table:
 - Stores user account information
