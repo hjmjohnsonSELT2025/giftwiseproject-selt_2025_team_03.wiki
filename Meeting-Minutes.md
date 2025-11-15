@@ -11,6 +11,9 @@
 - Anel was working on tests, adding files to repo and aiding in app development
 - Sullivan was primarily working on app development (views, routes, etc.)
 - Blake did a lot of GitHub deliverable updates (updating home page, adding Lo-Fi and Sprint 1 summary, etc.)
+  - Have a login and register page, but still working on routes and inner functionality
+  - Feature tests have been added for signup/login, rspec tests are being developed
+  - We will all work independently to do what tasks our available time allows, but moreso focus on documenting tasks
 
 # 2025-11-13 Morning In-Person Meeting
 ## Attended by: Sullivan, Blake, Molly
