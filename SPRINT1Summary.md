@@ -1,5 +1,5 @@
-# Sprint 1 Summary
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
+# Sprint 1 Summary
 
 ## UI Sketches
 
@@ -91,8 +91,6 @@ Recipients Table:
 **Sprint Results:** Sprint 1 is progressing well. We completed planning, created UI sketches and storyboards, designed our database schema, and began implementing core features. The initial learning curve with Rails and Git slowed us slightly, but we've established good processes going forward.
 
 **Next Steps:** Completing user authentication, finishing recipients CRUD operations, implementing dashboard functionality, and recipient functionality will get pushed into next iteration. For Sprint 2, we will focus on the user stories that contain events feature, LLM integration for gift suggestions, and UI styling improvements.
-
-[Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki)
 
 
 
