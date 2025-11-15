@@ -5,6 +5,13 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-14 Evening Hybrid Meeting
+## Attended by: Sullivan, Anel, Blake, Molly
+- Molly was present but working on an extension, contributed verbally for various questions until took breaks or submitted
+- Anel was working on tests, adding files to repo and aiding in app development
+- Sullivan was primarily working on app development (views, routes, etc.)
+- Blake did a lot of GitHub deliverable updates (updating home page, adding Lo-Fi and Sprint 1 summary, etc.)
+
 # 2025-11-13 Morning In-Person Meeting
 ## Attended by: Sullivan, Blake, Molly
 - Gave update on current workloads (Molly will start work asap finishing existing SELT deliverables, Blake has gotten a base app launched but with the check the logs, Blake will start further work this evening on LoFi before aiding in any other lacking areas)
