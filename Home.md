@@ -10,6 +10,7 @@ Welcome to the **Gift Wise** project wiki. This documentation tracks our develop
 * **[Meeting Minutes](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki/Meeting-Minutes)** – Team meeting logs, decisions, assignments, and sprint updates
 * **Sprint Documentation**
    * **[Sprint 1 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki/SPRINT1Summary)** – Completed
+   * **[Sprint 2 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki/SPRINT2Summary)** - In Progress
 
 ---
 
