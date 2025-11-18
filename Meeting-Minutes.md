@@ -5,6 +5,13 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-18 Evening Hybrid Meeting
+## Attended by: Sullivan, Anel, Blake, Molly
+- Anel and Molly will coordinate to focus on tests these next few days
+- Blake will focus on recipients page
+- Sullivan will focus on registration
+- Generally, we will focus on midterms today/tomorrow
+
 # 2025-11-14 Evening Hybrid Meeting
 ## Attended by: Sullivan, Anel, Blake, Molly
 - Molly was present but working on an extension, contributed verbally for various questions until took breaks or submitted
