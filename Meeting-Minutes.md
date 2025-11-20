@@ -5,7 +5,14 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
-# 2025-11-18 Evening Hybrid Meeting
+# 2025-11-20 Afternoon In-Person Meeting
+## Attended by: Sullivan, Anel, Blake, Molly
+- Sullivan added a little more design to views
+- Anel and Molly have worked on Cucumber in Google Doc, Anel has typed up the work to push
+- Molly will aim to get some physical Lo-Fi drawings for Friday meetings for view implementation
+- Blake and Sullivan will do more backend work, view addition
+
+# 2025-11-18 Afternoon In-Person Meeting
 ## Attended by: Sullivan, Anel, Blake, Molly
 - Anel and Molly will coordinate to focus on tests these next few days
 - Blake will focus on recipients page
