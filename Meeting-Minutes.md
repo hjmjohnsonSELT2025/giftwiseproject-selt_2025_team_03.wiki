@@ -7,6 +7,15 @@
 
 # 2025-11-20 Afternoon In-Person Meeting
 ## Attended by: Sullivan, Anel, Blake, Molly
+- Plans on starting progress are: Blake and Sullivan will be continuing work this evening; Molly will be doing minor things next few days but will start major work Sunday/Monday due to competing project deadlines/work hours; Anel will be continuing work starting this weekend;
+- Blake and Sullivan will be doing initial collaboration to further progress the app
+- Anel will be typing up features from paper Lo-Fi drawings done and uploaded to Teams from Molly
+- Molly will be working on recording conventions onto Teams/GitHub, then joining where work is needed
+- No class period treated like work period, no evening meeting
+- Further roles will be iterated from Teams channel communication
+
+# 2025-11-20 Afternoon In-Person Meeting
+## Attended by: Sullivan, Anel, Blake, Molly
 - Sullivan added a little more design to views
 - Anel and Molly have worked on Cucumber in Google Doc, Anel has typed up the work to push
 - Molly will aim to get some physical Lo-Fi drawings for Friday meetings for view implementation
