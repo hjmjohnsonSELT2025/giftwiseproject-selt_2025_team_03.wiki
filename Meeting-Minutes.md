@@ -5,9 +5,11 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
-# 2025-11-25 Morning-Afternoon In-Person Meeting
-## Attended by: Anel, Molly
-- 
+# 2025-11-25 Morning-Afternoon In-Person Meeting/Worktime
+## Attended by: Anel, Molly; (Zoom) Sullivan
+- Caught Anel up on work Molly, Sullivan did
+- Sullivan and Molly finalized fixing of routes for the login/register page to the dashboard
+- Anel will be updating to main and adding base buttons/links to dashboard so Molly/Sullivan can add functionality
 
 # 2025-11-20 Afternoon In-Person Meeting
 ## Attended by: Sullivan, Anel, Blake, Molly
