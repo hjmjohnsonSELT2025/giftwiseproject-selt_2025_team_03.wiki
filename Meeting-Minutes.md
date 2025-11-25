@@ -5,6 +5,10 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-25 Morning-Afternoon In-Person Meeting
+## Attended by: Anel, Molly
+- 
+
 # 2025-11-20 Afternoon In-Person Meeting
 ## Attended by: Sullivan, Anel, Blake, Molly
 - Plans on starting progress are: Blake and Sullivan will be continuing work this evening; Molly will be doing minor things next few days but will start major work Sunday/Monday due to competing project deadlines/work hours; Anel will be continuing work starting this weekend;
