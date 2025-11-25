@@ -6,10 +6,11 @@
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
 # 2025-11-25 Morning-Afternoon In-Person Meeting/Worktime
-## Attended by: Anel, Molly; (Zoom) Sullivan
-- Caught Anel up on work Molly, Sullivan did
+## Attended by: Anel, Molly; (Zoom) Sullivan (2nd quarter)
+- Caught Anel up on work Molly, Sullivan did Sunday-Tuesday morning
 - Sullivan and Molly finalized fixing of routes for the login/register page to the dashboard
-- Anel will be updating to main and adding base buttons/links to dashboard so Molly/Sullivan can add functionality
+- Anel will be updating to work from main and adding base buttons/links to dashboard html so Molly/Sullivan can add functionality, while Molly will work on the gift html, and Sullivan will work on the recipient html; for tomorrow so functionality can be added.
+- Future meetings will be planned to shift around, based on feedback from Sullivan/Blake on their availabilities; This meeting is more about catching up on work since Friday, planning upcoming work.
 
 # 2025-11-20 Afternoon In-Person Meeting
 ## Attended by: Sullivan, Anel, Blake, Molly
