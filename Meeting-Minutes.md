@@ -9,7 +9,7 @@
 ## Attended by: Molly, Sullivan, Blake, Anel
 - Users_controller some routing issues from PR, redirect to user_path_user, new_user quickly debugging between Blake, our other versions
 - Got slightly differing versions/database changes merged as a group
-- Molly will working on gift pages, some BDD collaboration; Sullivan will work on the JavaScript, Recipients Page, maybe Profile actions; Blake will working on further events pages; Anel will work on adding and pushing BDD/cucumber tests and RSpec for profile/recipient/events pages
+- Molly will working on gift pages, some BDD collaboration; Sullivan will work on the JavaScript, Recipients Page, maybe Profile actions; Blake will working on further events pages; Anel will work on adding and pushing BDD/cucumber tests, maybe also RSpec for profile/recipient/events pages, and initial work on the sprint summary
 
 # 2025-11-25 Morning-Afternoon In-Person Meeting/Worktime
 ## Attended by: Anel, Molly; (Zoom) Sullivan (2nd quarter)
