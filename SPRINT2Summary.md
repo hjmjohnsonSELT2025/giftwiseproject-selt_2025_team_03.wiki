@@ -53,10 +53,14 @@ Recipients Table:
 
 **List of selected features for Sprint 2:**
 * **User logout** – Completed
-* **Dashboard with summary cards** – In Progress
+* **Dashboard with summary cards** – Completed
+* **Create page for User Profile** - In Progress
 * **Create recipient with detailed profile** – In Progress 
 * **View recipients list** – In Progress 
 * **Delete recipient** – In Progress 
+* **Create event with details** - In Progress
+* **Delete event** – In Progress 
+
 
 **Summary:** For Sprint 2, We have built on out progress from sprint 1. We ensured that our login and signup pages work properly and as intended. We have set up our dashboard with summary cards, the dashboard contains buttons that allows the user to navigate to other pages on the website such as the events page, user profile page, and recipients page.
 
@@ -72,4 +76,4 @@ Recipients Table:
 ## Conclusion
 **Sprint Results:** Sprint 2 has progressed well, we have been able to set up many different functional views for our website alongside improved UI styling. We have been more successful working together as well working with Git and our different branches. We ensured to properly merge our branches into main by using a pull request template. Moving forward we need to improve on writing tests before implementing code as well communicating the tasks of each teammate.
 
-**Next Steps:** For sprint 3 out goal is to finish the remaining user stories. We want to focus LLM integration for gift suggestions as well as allowing users to collaborate on events for gifts. 
+**Next Steps:** For sprint 3 out goal is to finish the remaining user stories left over from sprint 2. Furthermore, we want to focus LLM integration for gift suggestions as well as allowing users to collaborate on events for gifts. 
