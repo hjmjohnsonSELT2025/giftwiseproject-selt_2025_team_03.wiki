@@ -5,3 +5,71 @@
 
 **Pictured below are our lo-fi sketches for Sprint 2 features:**
 
+### 1. Dashboard
+![Dashboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_dashboard_sketch.png)
+
+### 2. Create Recipient Form
+![Recipient Form](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_recipient_form_sketch.png)
+
+### 3. Recipients List
+![Recipient List](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_recipients_list_sketch.png)
+
+### 4. Create Event Form
+![Event Form](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_event_form_sketch.png)
+
+### 5. Event List
+![Event List](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_recipients_list_sketch.png)
+
+### 6. User Profile
+![Profile](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/profile_sketch.png)
+
+---
+
+## Sprint 2 User Flow Storyboard
+![User Flow Storyboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_storyboard.png)
+
+**Navigation Flow:**
+- New users: Login → Sign Up → Dashboard
+- Returning users: Login → Dashboard
+- Managing recipients: Dashboard → Recipients List → Add/Edit/Delete
+- Managing events: Dashboard → Events List → Add/Edit/Delete
+- Logout: Any page → Login
+
+---
+
+## Database Schema
+
+### Tables for Sprint 1
+
+Users Table:
+
+Recipients Table:
+
+---
+
+## Summary of Iteration
+
+### Feature Completion
+
+**List of selected features for Sprint 2:**
+* **User logout** – Completed
+* **Dashboard with summary cards** – In Progress
+* **Create recipient with detailed profile** – In Progress 
+* **View recipients list** – In Progress 
+* **Delete recipient** – In Progress 
+
+**Summary:** For Sprint 2, We have built on out progress from sprint 1. We ensured that our login and signup pages work properly and as intended. We have set up our dashboard with summary cards, the dashboard contains buttons that allows the user to navigate to other pages on the website such as the events page, user profile page, and recipients page.
+
+---
+
+## Mitigation Actions for Future Iterations
+* Write tests before implementation code
+* Clearly assign tasks to specific team members
+* Hold each other accountable with weekly check-ins
+
+---
+
+## Conclusion
+**Sprint Results:** Sprint 2 has progressed well, we have been able to set up many different functional views for our website alongside improved UI styling. We have been more successful working together as well working with Git and our different branches. We ensured to properly merge our branches into main by using a pull request template. Moving forward we need to improve on writing tests before implementing code as well communicating the tasks of each teammate.
+
+**Next Steps:** For sprint 3 out goal is to finish the remaining user stories. We want to focus LLM integration for gift suggestions as well as allowing users to collaborate on events for gifts. 
