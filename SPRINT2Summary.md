@@ -18,7 +18,7 @@
 ![Event Form](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_event_form_sketch.png)
 
 ### 5. Event List
-![Event List](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_recipients_list_sketch.png)
+![Event List](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/sprint2_events_list_sketch.png)
 
 ### 6. User Profile
 ![Profile](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/images/profile_sketch.png)
