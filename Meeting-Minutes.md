@@ -5,6 +5,11 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-11-28 Morning-Afternoon Hybrid Meeting
+## Attended by: Molly, Blake, Anel, Sullivan
+- Blake working on new events page/will be done shortly, Sullivan's recipients pages mostly done/finishing up formatting, Molly will continue work for gift_ideas pages, Anel got a majority of project 2 summary up
+- Everyone will continue working on their work for 6/7 pm, providing updates on Teams as go, before at that point making sure everyone's work functions on each other's/adding procedure items like tests/documentation.
+
 # 2025-11-26 Morning-Afternoon Zoom Meeting
 ## Attended by: Molly, Sullivan, Blake, Anel
 - Users_controller some routing issues from PR, redirect to user_path_user, new_user quickly debugging between Blake, our other versions
