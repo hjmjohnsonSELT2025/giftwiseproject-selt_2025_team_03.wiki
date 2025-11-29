@@ -76,10 +76,10 @@ GiftIdeas Table:
 * **User logout** – Completed
 * **Dashboard with summary cards** – Completed
 * **Create page for User Profile** - In Progress
-* **Create recipient with detailed profile** – In Progress 
-* **View recipients list** – In Progress 
-* **Delete recipient** – In Progress 
-* **Create event with details** - In Progress
+* **Create recipient with detailed profile** – Completed 
+* **View recipients list** – Completed 
+* **Delete recipient** – Completed 
+* **Create event with details** - Completed
 * **Delete event** – In Progress 
 
 
