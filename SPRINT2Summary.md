@@ -63,7 +63,7 @@ EventRecipients Table
 
 GiftIdeas Table:
 - Stores gift suggestions for specific event-recipient pair
-- Belongs to event_recipient
+- Belongs to user, event_recipient
 - Contains gift title, price, status, URL and notes
 
 ---
@@ -81,6 +81,17 @@ GiftIdeas Table:
 * **Delete recipient** – Completed 
 * **Create event with details** - Completed
 * **Delete event** – In Progress 
+* **Add gift** - Completed
+* **Gift idea tracking** - Completed
+* **Assign recipients to events** - Completed
+* **Gift budget** - Completed
+* **Set gift status** - In Progress
+* **View gift status** -In Progress
+* **Hide gift ideas from recipients** - Completed (Sprint 2 scope), In Progress (Sprint 3 scope)
+* **Edit event details** - In Progress
+* **Session management** - In Progress
+* **Profile customization** - In Progress
+* **View all events** - Completed
 
 
 **Summary:** For Sprint 2, We have built on out progress from sprint 1. We ensured that our login and signup pages work properly and as intended. We have set up our dashboard with summary cards, the dashboard contains buttons that allows the user to navigate to other pages on the website such as the events page, user profile page, and recipients page.
