@@ -5,6 +5,13 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-12-02 Morning-Afternoon In-Person Meeting
+## Attended by: Molly, Blake, Anel, Sullivan
+- Update on points lost for last sprint, found method to do a review (Go to PR, click on Files Changed tab, in a file click a blue + for a line of code, and start review); Reviewed project issues to go through backlog for planning/adding tags.
+- Sullivan did a PR of some bugs pointed out from Sprint 2 as well as major quality of life updates, will push PR to Heroku main to also check. 
+- Notes: Recipient profiles aren't directly one person's profiles, but a created account placeholder.
+- Molly will plan on adding a template for reviews on PRs, and we all will be doing the roles assigned in Sprint 2/3, 
+
 # 2025-11-28 Morning-Afternoon Hybrid Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
 - Blake working on new events page/will be done shortly, Sullivan's recipients pages mostly done/finishing up formatting, Molly will continue work for gift_ideas pages, Anel got a majority of project 2 summary up
