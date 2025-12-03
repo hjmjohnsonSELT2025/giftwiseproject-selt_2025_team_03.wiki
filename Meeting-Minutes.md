@@ -5,6 +5,13 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-12-03 Morning-Afternoon Class-In-Person Meeting
+## Attended by: Molly, Blake, Anel, Sullivan
+- Some notes to each other on future plans.
+- Sullivan is planning to have collaboration be an event sub page, allow users to set Gift Givers' profiles public or private, and allowing to set specific recipient information public/private.
+- Some time adjustments, dropping Thursday meetings due to meeting today.
+- Start a sharing of template.
+
 # 2025-12-02 Morning-Afternoon In-Person Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
 - Update on points lost for last sprint, found method to do a review (Go to PR, click on Files Changed tab, in a file click a blue + for a line of code, and start review); Reviewed project issues to go through backlog for planning/adding tags.
