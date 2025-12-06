@@ -5,6 +5,15 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-12-05
+## Attended by: Molly, Blake, Anel, Sullivan
+- Molly states issues with API—only allows for a paid key. May need to reconsider LLM choice, explore other options.
+- Anel is working on notifications. Stated some issues with adding recipients in his env. Exploring options to permit user to opt out of notifications. Possibility of exploring SMS-based notifications. 
+- Sullivan is working to approve Blake's PR he submitted, reviewing. 
+- Issues in the persistence layer in almost all environments.
+- Blake added a 3 event-related pages, will 
+
+
 # 2025-12-03 Morning-Afternoon Class-In-Person Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
 - Some notes to each other on future plans.
