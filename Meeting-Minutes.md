@@ -7,7 +7,11 @@
 
 # 2025-12-12 Morning-Afternoon Hybrid Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
-- 
+- Anel approved Sullivan's PR request
+- Sullivan mentions collaborations issue where accepting event invitations doesn't do anything for the invitee. 
+- Molly working on implementation of LLM API. Confirming/validating client-side interactions with LLM. 
+- Anel has everything working locally for notifications.
+- Blake working with RSpec and Cucumber tests. Will merge from `main` to update his branch and get tests implemented.
 
 # 2025-12-11 Evening Zoom Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
