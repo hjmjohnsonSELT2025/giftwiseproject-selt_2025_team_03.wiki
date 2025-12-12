@@ -5,13 +5,22 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
-# 2025-12-05
+# 2025-12-11 Evening Zoom Meeting
+## Attended by: Molly, Blake, Anel, Sullivan
+- Molly (and maybe Sullivan) will work on adding LLM
+- Blake added gift ideas, will work on adding tests to remaining files/can do Summary 3
+- Sullivan and Anel will also work on adding tests to remaining files/Summary 3
+- Sullivan got most collaboration features/done PR, has discussion board left
+- Features left: LLM, discussion board/collab, notifications (on Heroku) -> aim to finish all/PR by Friday/early Saturday to work out bugs.
+- Anel can approve Sullivan's PR/review real quick
+
+# 2025-12-05 Evening Hybrid Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
 - Molly states issues with API—only allows for a paid key. May need to reconsider LLM choice, explore other options.
 - Anel is working on notifications. Stated some issues with adding recipients in his env. Exploring options to permit user to opt out of notifications. Possibility of exploring SMS-based notifications. 
 - Sullivan is working to approve Blake's PR he submitted, reviewing. 
 - Issues in the persistence layer in almost all environments.
-- Blake added a 3 event-related pages, will 
+- Blake added a 3 event-related pages, will try to do another PR?
 
 
 # 2025-12-03 Morning-Afternoon Class-In-Person Meeting
