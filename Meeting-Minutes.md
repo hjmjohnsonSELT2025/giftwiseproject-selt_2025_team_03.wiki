@@ -5,6 +5,10 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-12-12 Morning-Afternoon Hybrid Meeting
+## Attended by: Molly, Blake, Anel, Sullivan
+- 
+
 # 2025-12-11 Evening Zoom Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
 - Molly (and maybe Sullivan) will work on adding LLM
