@@ -15,4 +15,4 @@
 ![Gift List](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_gifts_sketch.png)
 
 ### 4. Gift Form
-![Gift Form](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_add_gift_sketch.png)
+![Gift Form](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sptint3_add_gift_sketch.png)
