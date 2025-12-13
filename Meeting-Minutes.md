@@ -5,6 +5,13 @@
 - Anel cannot attend TTh morning meetings
 - Allows for everyone to attend at least 3 meetings with Friday's attended by all.
 
+# 2025-12-13 Afternoon Zoom Meeting
+## Attended by: Molly, Anel, Sullivan
+- Anel working on email notifications (Google SSMP) from personal gmail, else domain issues; Has a working base template though + has tests done for his work, may do PR soon.
+- Sullivan working on invite persistence, collaborations.
+- Molly has been working on LLM, and has a response/model persistence now; Working on translating to gift_ideas/getting partial render setup; Has one error in terms of certain refreshes event id is lost.
+- Added/planned on adding an additional meeting at 6pm so can also check in with Blake.
+
 # 2025-12-12 Morning-Afternoon Hybrid Meeting
 ## Attended by: Molly, Blake, Anel, Sullivan
 - Anel approved Sullivan's PR request
