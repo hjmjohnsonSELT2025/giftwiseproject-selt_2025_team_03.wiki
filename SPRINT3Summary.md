@@ -16,3 +16,8 @@
 
 ### 4. Gift Form
 ![Gift Form](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sptint3_add_gift_sketch.png)
+
+---
+
+## Sprint 3 User Flow Storyboard
+![User Flow Storyboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_storyboard.png)
