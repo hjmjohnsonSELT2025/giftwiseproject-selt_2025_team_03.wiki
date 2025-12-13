@@ -20,4 +20,12 @@
 ---
 
 ## Sprint 3 User Flow Storyboard
-![User Flow Storyboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_storyboard.png)
+![User Flow Storyboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/spint3_storyboard.png)
+
+**Navigation Flow:**
+- New users: Login → Sign Up → Dashboard
+- Returning users: Login → Dashboard
+- Managing recipients: Dashboard → Recipients List → Add/Edit/Delete
+- Managing events: Dashboard → Events List → Add/Edit/Delete
+- Managing Gift Ideas: 
+- Logout: Any page → Login
