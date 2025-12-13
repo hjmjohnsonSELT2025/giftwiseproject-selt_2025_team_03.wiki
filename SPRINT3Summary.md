@@ -11,7 +11,7 @@
 ### 2. Edit Event
 ![Edit Event](https://github.co./hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_edit_event_sketch.png)
 
-### 4. Gift List
+### 3. Gift List
 ![Gift List](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_gifts_sketch.png)
 
 ### 4. Gift Form
