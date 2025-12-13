@@ -20,7 +20,7 @@
 ---
 
 ## Sprint 3 User Flow Storyboard
-![User Flow Storyboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/spint3_storyboard.png)
+![User Flow Storyboard](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/spint3_storyboard_sketch.png)
 
 **Navigation Flow:**
 - New users: Login → Sign Up → Dashboard
