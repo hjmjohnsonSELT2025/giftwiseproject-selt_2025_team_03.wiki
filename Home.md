@@ -11,7 +11,7 @@ Welcome to the **Gift Wise** project wiki. This documentation tracks our develop
 * **Sprint Documentation**
    * **[Sprint 1 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki/SPRINT1Summary)** – Completed
    * **[Sprint 2 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki/SPRINT2Summary)** - Completed
-
+   * **[Sprint 3 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/wiki/SPRINT3Summary)** - Completed
 ---
 
 ## About Our Team
