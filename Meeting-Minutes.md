@@ -11,6 +11,10 @@
 - Anel making progress on notifications, but working on a certain type of notification to trigger properly.
 - Molly nothing new to report as was doing grocery shopping in time between last meeting and moved up evening time.
 - Molly reviewed and approved Blake's PR while waiting for Sullivan to join at original time.
+- Group discussed plans for getting slides in by Monday EOD deadline.
+- Sullivan updated some styling, shared partials. Mainly planning on adding discussion thread, tests.
+- In worktime, Anel has gotten notifications done/nearly, along with tests; Working on summary.
+- Discussing plans for tonight, Sullivan will be final pusher/tagger.
 
 # 2025-12-13 Afternoon Zoom Meeting
 ## Attended by: Molly, Anel, Sullivan
