@@ -32,7 +32,7 @@
 
 ## Database Schema
 
-### Tables for Sprint 2
+### Tables for Sprint 3
 ![Database Schema](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_database_schema_sketch.png)
 
 ---
@@ -72,7 +72,7 @@ EventInvitations Table:
 
 ### Feature Completion
 
-**List of selected features for Sprint 2:**
+**List of selected features for Sprint 3:**
 * **Create page for User Profile** - Completed
 * **Delete event** – Completed
 * **Set gift status** - Completed
