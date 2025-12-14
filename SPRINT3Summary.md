@@ -34,7 +34,37 @@
 
 ### Tables for Sprint 2
 ![Database Schema](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_database_schema_sketch.png)
+
 ---
+
+Users Table:
+- Stores user account information
+- Required fields: name, email, password
+
+Recipients Table:
+- Stores gift recipient information
+- Belongs to a user (user_id foreign key)
+- Contains details for AI gift suggestions
+
+Events Table:
+- Store upcoming occasions
+- Belongs to a user
+- Includes event details such as date, theme, budget and location
+
+EventRecipients Table
+- Join table linking events and recipients
+- Represents which recipient is assigned to which event
+- Tracks budget for each recipient and notes for a specific event
+
+GiftIdeas Table:
+- Stores gift suggestions for specific event-recipient pair
+- Belongs to user, event_recipient
+- Contains gift title, price, status, URL and notes
+
+EventInvitations Table:
+- Allows one user to invite another to an user event
+- Tracks invitation status
+- Prevents duplicate inivitations for the same event and invitee
 
 ---
 
