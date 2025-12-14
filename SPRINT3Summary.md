@@ -67,6 +67,47 @@ EventInvitations Table:
 - Tracks invitation status
 - Prevents duplicate inivitations for the same event and invitee
 
+Attendees Table:
+- Tracks which users are attending an event and their role
+- Belongs to event and user
+- Ensures a user cannot attend the same event more than once
+
+EventMessages Table
+- Stores messages sent by users in a specific event
+- Belongs to event and user
+
+Chats Table
+- Represents AI or user chat sessions related to a specific event-recipient pair
+- Belongs to event recipient and user
+- Has many messages
+
+Messages Table
+- Stores individual messages in a chat
+- Belongs to chat
+- Tracks tokens, raw content, and message role
+
+Models Table
+- Stores AI model information used for chats
+- Includes provider, model type, capabilities, context window, pricing, and metadata
+- Has many chats and messages
+
+ToolCalls Table
+- Tracks tool calls made during AI chat
+- Belongs to a message
+- Stores tool name and json arguments
+
+ActiveStorageBlobs Table
+- Stores metadata for uploaded files
+- Has many attachments and variant records
+
+ActiveStorageAttachments Table
+- Links uploaded files to any record in the app
+- Belongs to a blob
+
+ActiveStorageVariantRecords Table
+- Stores image or file variants
+- Belongs to a blob
+
 ---
 
 ## Summary of Iteration
