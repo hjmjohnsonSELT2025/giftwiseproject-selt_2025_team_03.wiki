@@ -29,3 +29,43 @@
 - Managing events: Dashboard → Events List → Add/Edit/Delete
 - Managing Gift Ideas: 
 - Logout: Any page → Login
+
+## Database Schema
+
+### Tables for Sprint 2
+![Database Schema](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_database_schema_sketch.png)
+---
+
+---
+
+## Summary of Iteration
+
+### Feature Completion
+
+**List of selected features for Sprint 2:**
+* **Create page for User Profile** - Completed
+* **Delete event** – Completed
+* **Set gift status** - Completed
+* **View gift status** - Completed
+* **Hide gift ideas from recipients** - Completed
+* **Edit event details** - Completed
+* **Session management** - Completed
+* **Profile customization** - Completed
+* **Send Notification To User** - Completed
+* **Allow user to disable notifications** - Completed
+* **View all events** - Completed
+* **Using LLM for Gift Ideas** - Completed
+
+
+**Summary:** For Sprint 3, We have built on out progress from sprint 2. We built on the the recipients and event pages adding functionality so that the user can search through and find any events or recipients that we have added. We have also added the functionality to add gift ideas for events and users. We integrated LLM for gift suggestions. Finally, we have added notifications for users to be notified about their events that are in a day or in a week.
+
+---
+
+## Mitigation Actions for Future Iterations
+* Write tests before implementation code
+* Start working on the Sprint earlier
+
+---
+
+## Conclusion
+**Sprint Results:** Sprint 3 has progressed well, we have been able to set up a working application to present as our final product. We fixed up our existing views, as well our adding extra features. We have been more successful using Github and our different branches. We were successful in splitting up assignments between everyone in the group. In the future we want to ensure that we write tests before implementing code and starting our sprint earlier.
