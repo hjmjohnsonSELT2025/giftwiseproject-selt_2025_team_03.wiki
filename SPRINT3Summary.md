@@ -33,7 +33,8 @@
 ## Database Schema
 
 ### Tables for Sprint 3
-![Database Schema](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_database_schema_sketch.png)
+![Database Schema](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_database_schema_part1.png)
+![Database Schema](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_03/blob/vukovic_sprint2_images/sprint3_database_schema_part2.png)
 
 ---
 
